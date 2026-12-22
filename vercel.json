@@ -1,0 +1,12 @@
+{
+  "redirects": [
+    {
+      "source": "/",
+      "has": [
+        { "type": "host", "value": "patroneditlocommunity\\.vercel\\.app" }
+      ],
+      "destination": "https://patroneditlo-toolbox.onrender.com/",
+      "permanent": false
+    }
+  ]
+}
